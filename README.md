@@ -6,7 +6,7 @@ not a diagnosis. It is a prototype, not reviewed by a health worker.
 
 The two-page memo is in [`memo/memo.pdf`](memo/memo.pdf).
 
-**Live app:** https://mama-guide-chi.vercel.app (access code sent separately; any user name).
+**Live app:** https://mama-guide-chi.vercel.app (open, no sign-in).
 Hosted as two Vercel projects: `frontend/` and `backend/`.
 
 ## How it works
