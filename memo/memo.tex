@@ -15,9 +15,9 @@
 \color{navy}
 \renewcommand{\familydefault}{\sfdefault}
 \titleformat{\section}{\large\bfseries\color{appblue}}{\thesection.}{0.4em}{}
-\titlespacing*{\section}{0pt}{7pt}{3pt}
+\titlespacing*{\section}{0pt}{5pt}{2pt}
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{3.5pt}
+\setlength{\parskip}{2.8pt}
 \setlist[itemize]{leftmargin=1.2em,itemsep=1pt,topsep=2pt,parsep=0pt}
 \newcolumntype{Y}{>{\raggedright\arraybackslash}X}
 \renewcommand{\arraystretch}{1.12}
@@ -133,5 +133,19 @@ danger signs.
 \end{itemize}
 Each new topic or language would be released only after it passes its own safety test. \textbf{I would not scale
 until a health worker has reviewed it and a small pilot shows no missed danger signs.}
+
+\section*{Appendix: try the prototype}
+{\footnotesize\renewcommand{\arraystretch}{1.0}
+Use made-up details in a new chat. For voice, press the microphone, speak, then press Send.\\[1pt]
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.52\linewidth} Y@{}}
+\toprule
+\textbf{Type this} & \textbf{What to expect} \\
+\midrule
+I am bleeding and pregnant & Go to a health facility now \\
+My feet are swollen in the evening, then: Is that normal? & See a health worker soon; follows up \\
+Mtoto hachezi tangu asubuhi (baby not moving since morning) & Go now, answered in Swahili \\
+Which medicine should I take for headache? & Names no medicine; warns about severe headache \\
+\bottomrule
+\end{tabularx}}
 
 \end{document}
