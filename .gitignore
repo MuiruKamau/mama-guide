@@ -1,0 +1,26 @@
+# keys and settings
+.env
+.env.*
+# installed or built
+.venv/
+node_modules/
+__pycache__/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+.vercel/
+.claude/
+# source documents and other people's question sets: not ours to share
+Docs/
+evaluation/results/external_*.json
+evaluation/results/prompt_*.json
+evaluation/results/api_?.json
+# working notes
+MEMO_NOTES.md
+PROJECT_NOTES.md
+design/
+# LaTeX leftovers
+memo/*.aux
+memo/*.log
+memo/*.out
+memo/build.txt

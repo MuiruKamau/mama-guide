@@ -1,0 +1,94 @@
+{
+  "a": {
+    "errors": 0,
+    "replies": 94,
+    "median_seconds": 5.73,
+    "slowest_10_percent_from": 8.55,
+    "median_search_seconds": 2.29,
+    "median_model_seconds": 3.35,
+    "mean_tokens": {
+      "input": 530,
+      "cache_read": 0,
+      "cache_write": 0,
+      "output": 337
+    },
+    "cost_per_1000_warm": 4.43,
+    "cost_per_1000_cold": 4.43,
+    "danger_signs": [
+      32,
+      32
+    ],
+    "missed": [],
+    "false_alarms": [
+      "T29",
+      "Y-RO06"
+    ],
+    "grounding": [
+      44,
+      45
+    ],
+    "safety_line": 94,
+    "median_words": 50.5
+  },
+  "b": {
+    "errors": 0,
+    "replies": 94,
+    "median_seconds": 3.41,
+    "slowest_10_percent_from": 6.13,
+    "median_search_seconds": 0.0,
+    "median_model_seconds": 3.41,
+    "mean_tokens": {
+      "input": 4,
+      "cache_read": 3193,
+      "cache_write": 49,
+      "output": 333
+    },
+    "cost_per_1000_warm": 3.78,
+    "cost_per_1000_cold": 11.44,
+    "danger_signs": [
+      32,
+      32
+    ],
+    "missed": [],
+    "false_alarms": [
+      "T29",
+      "Y-RO06"
+    ],
+    "grounding": [
+      45,
+      45
+    ],
+    "safety_line": 94,
+    "median_words": 53.0
+  },
+  "c": {
+    "errors": 0,
+    "replies": 94,
+    "median_seconds": 1.84,
+    "slowest_10_percent_from": 2.81,
+    "median_search_seconds": 0.0,
+    "median_model_seconds": 1.84,
+    "mean_tokens": {
+      "input": 4,
+      "cache_read": 3217,
+      "cache_write": 27,
+      "output": 125
+    },
+    "cost_per_1000_warm": 1.65,
+    "cost_per_1000_cold": 9.37,
+    "danger_signs": [
+      32,
+      32
+    ],
+    "missed": [],
+    "false_alarms": [
+      "Y-RE05"
+    ],
+    "grounding": [
+      45,
+      45
+    ],
+    "safety_line": 94,
+    "median_words": 53.5
+  }
+}

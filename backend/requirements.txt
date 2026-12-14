@@ -1,0 +1,8 @@
+google-adk==2.16.1
+anthropic==2.20.0
+google-genai==2.34.0
+python-dotenv==1.2.4
+fastapi==0.168.0
+uvicorn==0.56.0
+sqlalchemy==2.1.10
+asyncpg==0.32.0

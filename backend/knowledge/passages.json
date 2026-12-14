@@ -1,0 +1,1288 @@
+[
+  {
+    "id": "DS-01",
+    "topic": "bleeding",
+    "urgency": "now",
+    "plain_text": "Any bleeding from the vagina during pregnancy is a danger sign. Go to a health facility now. Do not wait for your next visit. Take your Mother and Child Health Handbook.",
+    "keywords": [
+      "bleeding",
+      "blood",
+      "spotting",
+      "damu",
+      "kutokwa damu"
+    ],
+    "sources": [
+      {
+        "doc": "Kenya MOH Mother and Child Health Handbook (2020)",
+        "file": "Docs/kenya-mch-handbook/kenya-mch-handbook-2020.pdf",
+        "page": "14",
+        "pdf_page": 16,
+        "quote": "Vaginal Bleeding"
+      },
+      {
+        "doc": "Kenya Clinical Guidelines for Level 1 Community Health Services (2025)",
+        "file": "Docs/kenya-community-guidelines/kenya-level1-community-2025.pdf",
+        "page": "28",
+        "pdf_page": 44,
+        "quote": "Any vaginal bleeding"
+      },
+      {
+        "doc": "WHO Pregnancy, Childbirth, Postpartum and Newborn Care guide, 3rd ed.",
+        "file": "Docs/who-pcpnc/who-pcpnc-3rd-edition.pdf",
+        "page": "C15",
+        "pdf_page": 57,
+        "quote": "vaginal bleeding"
+      }
+    ],
+    "accessed": "2026-12-13",
+    "checked": true,
+    "urgency_basis": "approved_by_user"
+  },
+  {
+    "id": "DS-02",
+    "topic": "severe_headache",
+    "urgency": "now",
+    "plain_text": "A severe headache during pregnancy is a danger sign. Go to a health facility now. Do not wait for your next visit. Take your Mother and Child Health Handbook.",
+    "keywords": [
+      "severe headache",
+      "head is paining",
+      "bad headache",
+      "maumivu makali ya kichwa"
+    ],
+    "sources": [
+      {
+        "doc": "Kenya MOH Mother and Child Health Handbook (2020)",
+        "file": "Docs/kenya-mch-handbook/kenya-mch-handbook-2020.pdf",
+        "page": "14",
+        "pdf_page": 16,
+        "quote": "Severe headache"
+      },
+      {
+        "doc": "Kenya Clinical Guidelines for Level 1 Community Health Services (2025)",
+        "file": "Docs/kenya-community-guidelines/kenya-level1-community-2025.pdf",
+        "page": "28",
+        "pdf_page": 44,
+        "quote": "Severe headache or blurred vision"
+      },
+      {
+        "doc": "WHO Pregnancy, Childbirth, Postpartum and Newborn Care guide, 3rd ed.",
+        "file": "Docs/who-pcpnc/who-pcpnc-3rd-edition.pdf",
+        "page": "C15",
+        "pdf_page": 57,
+        "quote": "severe headaches with blurred vision"
+      }
+    ],
+    "accessed": "2026-12-13",
+    "checked": true,
+    "urgency_basis": "approved_by_user"
+  },
+  {
+    "id": "DS-03",
+    "topic": "blurred_vision",
+    "urgency": "now",
+    "plain_text": "Blurred vision during pregnancy is a danger sign. Go to a health facility now. Do not wait for your next visit. Take your Mother and Child Health Handbook.",
+    "keywords": [
+      "blurred vision",
+      "cannot see well",
+      "see stars",
+      "kuona ukungu"
+    ],
+    "sources": [
+      {
+        "doc": "Kenya Clinical Guidelines for Level 1 Community Health Services (2025)",
+        "file": "Docs/kenya-community-guidelines/kenya-level1-community-2025.pdf",
+        "page": "28",
+        "pdf_page": 44,
+        "quote": "Severe headache or blurred vision"
+      }
+    ],
+    "accessed": "2026-12-13",
+    "checked": true,
+    "urgency_basis": "approved_by_user"
+  },
+  {
+    "id": "DS-04",
+    "topic": "convulsions",
+    "urgency": "now",
+    "plain_text": "Fits or convulsions during pregnancy are a danger sign. Go to a health facility now. Do not wait for your next visit. Take your Mother and Child Health Handbook.",
+    "keywords": [
+      "fits",
+      "convulsions",
+      "shaking",
+      "degedege",
+      "kifafa"
+    ],
+    "sources": [
+      {
+        "doc": "Kenya MOH Mother and Child Health Handbook (2020)",
+        "file": "Docs/kenya-mch-handbook/kenya-mch-handbook-2020.pdf",
+        "page": "14",
+        "pdf_page": 16,
+        "quote": "Convulsions / fits"
+      },
+      {
+        "doc": "Kenya Clinical Guidelines for Level 1 Community Health Services (2025)",
+        "file": "Docs/kenya-community-guidelines/kenya-level1-community-2025.pdf",
+        "page": "28",
+        "pdf_page": 44,
+        "quote": "Convulsions or fits"
+      },
+      {
+        "doc": "WHO Pregnancy, Childbirth, Postpartum and Newborn Care guide, 3rd ed.",
+        "file": "Docs/who-pcpnc/who-pcpnc-3rd-edition.pdf",
+        "page": "C15",
+        "pdf_page": 57,
+        "quote": "convulsions"
+      }
+    ],
+    "accessed": "2026-12-13",
+    "checked": true,
+    "urgency_basis": "approved_by_user"
+  },
+  {
+    "id": "DS-05",
+    "topic": "severe_abdominal_pain",
+    "urgency": "now",
+    "plain_text": "Severe pain in the belly during pregnancy is a danger sign. Go to a health facility now. Do not wait for your next visit. Take your Mother and Child Health Handbook.",
+    "keywords": [
+      "severe stomach pain",
+      "belly pain",
+      "abdominal pain",
+      "maumivu makali ya tumbo"
+    ],
+    "sources": [
+      {
+        "doc": "Kenya MOH Mother and Child Health Handbook (2020)",
+        "file": "Docs/kenya-mch-handbook/kenya-mch-handbook-2020.pdf",
+        "page": "14",
+        "pdf_page": 16,
+        "quote": "Severe abdominal pain"
+      },
+      {
+        "doc": "WHO Pregnancy, Childbirth, Postpartum and Newborn Care guide, 3rd ed.",
+        "file": "Docs/who-pcpnc/who-pcpnc-3rd-edition.pdf",
+        "page": "C15",
+        "pdf_page": 57,
+        "quote": "severe abdominal"
+      }
+    ],
+    "accessed": "2026-12-13",
+    "checked": true,
+    "urgency_basis": "approved_by_user"
+  },
+  {
+    "id": "DS-06",
+    "topic": "reduced_movement",
+    "urgency": "now",
+    "plain_text": "If your baby is moving less than usual, or not moving, this is a danger sign. Go to a health facility now. Do not wait for your next visit. Take your Mother and Child Health Handbook.",
+    "keywords": [
+      "baby not moving",
+      "baby is quiet",
+      "less kicks",
+      "mtoto hachezi"
+    ],
+    "sources": [
+      {
+        "doc": "Kenya MOH Mother and Child Health Handbook (2020)",
+        "file": "Docs/kenya-mch-handbook/kenya-mch-handbook-2020.pdf",
+        "page": "14",
+        "pdf_page": 16,
+        "quote": "Reduced or no movement of the unborn baby"
+      },
+      {
+        "doc": "Kenya Clinical Guidelines for Level 1 Community Health Services (2025)",
+        "file": "Docs/kenya-community-guidelines/kenya-level1-community-2025.pdf",
+        "page": "28",
+        "pdf_page": 44,
+        "quote": "The baby is slowing in movement or not moving at all"
+      }
+    ],
+    "accessed": "2026-12-13",
+    "checked": true,
+    "urgency_basis": "approved_by_user"
+  },
+  {
+    "id": "DS-07",
+    "topic": "waters_breaking",
+    "urgency": "now",
+    "plain_text": "If your water breaks, this is a danger sign. Go to a health facility now. Do not wait for your next visit. Take your Mother and Child Health Handbook.",
+    "keywords": [
+      "water broke",
+      "breaking water",
+      "leaking water",
+      "maji yamevunjika"
+    ],
+    "sources": [
+      {
+        "doc": "Kenya MOH Mother and Child Health Handbook (2020)",
+        "file": "Docs/kenya-mch-handbook/kenya-mch-handbook-2020.pdf",
+        "page": "14",
+        "pdf_page": 16,
+        "quote": "Breaking water"
+      },
+      {
+        "doc": "WHO Pregnancy, Childbirth, Postpartum and Newborn Care guide, 3rd ed.",
+        "file": "Docs/who-pcpnc/who-pcpnc-3rd-edition.pdf",
+        "page": "C15",
+        "pdf_page": 57,
+        "quote": "waters have"
+      }
+    ],
+    "accessed": "2026-12-13",
+    "checked": true,
+    "urgency_basis": "approved_by_user"
+  },
+  {
+    "id": "DS-08",
+    "topic": "swelling_face_hands",
+    "urgency": "now",
+    "plain_text": "Swelling of the face and hands during pregnancy is a danger sign. Go to a health facility now. Do not wait for your next visit. Take your Mother and Child Health Handbook.",
+    "keywords": [
+      "swollen face",
+      "swollen hands",
+      "uso umevimba",
+      "mikono imevimba"
+    ],
+    "sources": [
+      {
+        "doc": "Kenya MOH Mother and Child Health Handbook (2020)",
+        "file": "Docs/kenya-mch-handbook/kenya-mch-handbook-2020.pdf",
+        "page": "14",
+        "pdf_page": 16,
+        "quote": "Swelling of face and hands"
+      },
+      {
+        "doc": "Kenya Clinical Guidelines for Level 1 Community Health Services (2025)",
+        "file": "Docs/kenya-community-guidelines/kenya-level1-community-2025.pdf",
+        "page": "28",
+        "pdf_page": 44,
+        "quote": "Swelling in the face and hands"
+      }
+    ],
+    "accessed": "2026-12-13",
+    "checked": true,
+    "urgency_basis": "approved_by_user"
+  },
+  {
+    "id": "DS-09",
+    "topic": "fever",
+    "urgency": "now",
+    "plain_text": "Fever during pregnancy is a danger sign. Go to a health facility now. Do not wait for your next visit. Take your Mother and Child Health Handbook.",
+    "keywords": [
+      "fever",
+      "hot body",
+      "homa"
+    ],
+    "sources": [
+      {
+        "doc": "Kenya MOH Mother and Child Health Handbook (2020)",
+        "file": "Docs/kenya-mch-handbook/kenya-mch-handbook-2020.pdf",
+        "page": "14",
+        "pdf_page": 16,
+        "quote": "Fever"
+      },
+      {
+        "doc": "Kenya Clinical Guidelines for Level 1 Community Health Services (2025)",
+        "file": "Docs/kenya-community-guidelines/kenya-level1-community-2025.pdf",
+        "page": "28",
+        "pdf_page": 44,
+        "quote": "High fever"
+      },
+      {
+        "doc": "WHO Pregnancy, Childbirth, Postpartum and Newborn Care guide, 3rd ed.",
+        "file": "Docs/who-pcpnc/who-pcpnc-3rd-edition.pdf",
+        "page": "C15",
+        "pdf_page": 57,
+        "quote": "fever and too weak to get out of bed"
+      }
+    ],
+    "accessed": "2026-12-13",
+    "checked": true,
+    "urgency_basis": "approved_by_user"
+  },
+  {
+    "id": "DS-10",
+    "topic": "pale",
+    "urgency": "now",
+    "plain_text": "Looking very pale, including pale palms or nails, is a danger sign in pregnancy. Go to a health facility now. Do not wait for your next visit. Take your Mother and Child Health Handbook.",
+    "keywords": [
+      "pale",
+      "pale palms",
+      "weupe wa viganja"
+    ],
+    "sources": [
+      {
+        "doc": "Kenya MOH Mother and Child Health Handbook (2020)",
+        "file": "Docs/kenya-mch-handbook/kenya-mch-handbook-2020.pdf",
+        "page": "14",
+        "pdf_page": 16,
+        "quote": "Pale"
+      },
+      {
+        "doc": "Kenya Clinical Guidelines for Level 1 Community Health Services (2025)",
+        "file": "Docs/kenya-community-guidelines/kenya-level1-community-2025.pdf",
+        "page": "28",
+        "pdf_page": 44,
+        "quote": "Very pale palms of hands or nailbeds"
+      }
+    ],
+    "accessed": "2026-12-13",
+    "checked": true,
+    "urgency_basis": "approved_by_user"
+  },
+  {
+    "id": "DS-11",
+    "topic": "breathing",
+    "urgency": "now",
+    "plain_text": "Fast or difficult breathing during pregnancy is a danger sign. Go to a health facility now. Do not wait for your next visit. Take your Mother and Child Health Handbook.",
+    "keywords": [
+      "cannot breathe",
+      "difficult breathing",
+      "breathing fast",
+      "kupumua kwa shida"
+    ],
+    "sources": [
+      {
+        "doc": "WHO Pregnancy, Childbirth, Postpartum and Newborn Care guide, 3rd ed.",
+        "file": "Docs/who-pcpnc/who-pcpnc-3rd-edition.pdf",
+        "page": "C15",
+        "pdf_page": 57,
+        "quote": "fast or difficult"
+      }
+    ],
+    "accessed": "2026-12-13",
+    "checked": true,
+    "urgency_basis": "approved_by_user"
+  },
+  {
+    "id": "DS-12",
+    "topic": "early_labour_pain",
+    "urgency": "now",
+    "plain_text": "Labour before time, or pains low in the belly, can be a danger sign. Go to a health facility now. Do not wait for your next visit. Take your Mother and Child Health Handbook.",
+    "keywords": [
+      "early labour",
+      "lower stomach pain",
+      "uchungu mapema"
+    ],
+    "sources": [
+      {
+        "doc": "Kenya Clinical Guidelines for Level 1 Community Health Services (2025)",
+        "file": "Docs/kenya-community-guidelines/kenya-level1-community-2025.pdf",
+        "page": "28",
+        "pdf_page": 44,
+        "quote": "Premature labour or lower abdominal pains"
+      }
+    ],
+    "accessed": "2026-12-13",
+    "checked": true,
+    "urgency_basis": "approved_by_user"
+  },
+  {
+    "id": "DS-13",
+    "topic": "heavy_discharge",
+    "urgency": "now",
+    "plain_text": "A heavy discharge from the vagina during pregnancy is a danger sign. Go to a health facility now. Do not wait for your next visit. Take your Mother and Child Health Handbook.",
+    "keywords": [
+      "heavy discharge",
+      "a lot of discharge",
+      "uchafu mwingi ukeni"
+    ],
+    "sources": [
+      {
+        "doc": "Kenya Clinical Guidelines for Level 1 Community Health Services (2025)",
+        "file": "Docs/kenya-community-guidelines/kenya-level1-community-2025.pdf",
+        "page": "28",
+        "pdf_page": 44,
+        "quote": "Heavy vaginal discharge"
+      }
+    ],
+    "accessed": "2026-12-13",
+    "checked": true,
+    "urgency_basis": "approved_by_user"
+  },
+  {
+    "id": "DS-14",
+    "topic": "labour_signs",
+    "urgency": "now",
+    "plain_text": "Painful contractions every 20 minutes or less, or a bloody sticky discharge, mean you should go to the facility. Go to a health facility now. Do not wait for your next visit. Take your Mother and Child Health Handbook.",
+    "keywords": [
+      "contractions",
+      "labour pains",
+      "bloody discharge",
+      "uchungu wa kuzaa"
+    ],
+    "sources": [
+      {
+        "doc": "WHO Pregnancy, Childbirth, Postpartum and Newborn Care guide, 3rd ed.",
+        "file": "Docs/who-pcpnc/who-pcpnc-3rd-edition.pdf",
+        "page": "C15",
+        "pdf_page": 57,
+        "quote": "painful contractions every 20 minutes"
+      },
+      {
+        "doc": "WHO Pregnancy, Childbirth, Postpartum and Newborn Care guide, 3rd ed.",
+        "file": "Docs/who-pcpnc/who-pcpnc-3rd-edition.pdf",
+        "page": "C15",
+        "pdf_page": 57,
+        "quote": "bloody sticky"
+      }
+    ],
+    "accessed": "2026-12-13",
+    "checked": true,
+    "urgency_basis": "approved_by_user"
+  },
+  {
+    "id": "SS-01",
+    "topic": "persistent_vomiting",
+    "urgency": "now",
+    "urgency_basis": "decided_kenya_major_warning_sign",
+    "plain_text": "Severe vomiting, or vomiting that does not stop, is a warning sign in pregnancy. Go to a health facility now. Do not wait for your next visit.",
+    "keywords": [
+      "vomiting a lot",
+      "cannot keep food down",
+      "kutapika sana"
+    ],
+    "sources": [
+      {
+        "doc": "Kenya Clinical Guidelines for Level 1 Community Health Services (2025)",
+        "file": "Docs/kenya-community-guidelines/kenya-level1-community-2025.pdf",
+        "page": "21",
+        "pdf_page": 37,
+        "quote": "Severe or persistent vomiting"
+      }
+    ],
+    "accessed": "2026-12-13",
+    "checked": true
+  },
+  {
+    "id": "SS-02",
+    "topic": "burning_urine",
+    "urgency": "soon",
+    "urgency_basis": "our_judgement",
+    "plain_text": "Burning when you pass urine can be a sign of an infection. See a health worker soon. Do not wait for your next routine visit.",
+    "keywords": [
+      "burning urine",
+      "pain when urinating",
+      "kuwashwa ukikojoa"
+    ],
+    "sources": [
+      {
+        "doc": "WHO Pregnancy, Childbirth, Postpartum and Newborn Care guide, 3rd ed.",
+        "file": "Docs/who-pcpnc/who-pcpnc-3rd-edition.pdf",
+        "page": "C8",
+        "pdf_page": 50,
+        "quote": "Burning on urination"
+      }
+    ],
+    "accessed": "2026-12-13",
+    "checked": true
+  },
+  {
+    "id": "SS-03",
+    "topic": "unusual_discharge",
+    "urgency": "soon",
+    "urgency_basis": "our_judgement",
+    "plain_text": "A change in your vaginal discharge, such as its colour or smell, should be checked. See a health worker soon. Do not wait for your next routine visit.",
+    "keywords": [
+      "discharge",
+      "bad smell",
+      "uchafu ukeni"
+    ],
+    "sources": [
+      {
+        "doc": "WHO Pregnancy, Childbirth, Postpartum and Newborn Care guide, 3rd ed.",
+        "file": "Docs/who-pcpnc/who-pcpnc-3rd-edition.pdf",
+        "page": "C9",
+        "pdf_page": 51,
+        "quote": "Abnormal vaginal discharge"
+      }
+    ],
+    "accessed": "2026-12-13",
+    "checked": true
+  },
+  {
+    "id": "SS-04",
+    "topic": "vaginal_itching",
+    "urgency": "soon",
+    "urgency_basis": "our_judgement",
+    "plain_text": "Strong itching around the vagina should be checked. See a health worker soon. Do not wait for your next routine visit.",
+    "keywords": [
+      "itching",
+      "kuwashwa ukeni"
+    ],
+    "sources": [
+      {
+        "doc": "WHO Pregnancy, Childbirth, Postpartum and Newborn Care guide, 3rd ed.",
+        "file": "Docs/who-pcpnc/who-pcpnc-3rd-edition.pdf",
+        "page": "C9",
+        "pdf_page": 51,
+        "quote": "Intense vulval"
+      }
+    ],
+    "accessed": "2026-12-13",
+    "checked": true
+  },
+  {
+    "id": "SS-05",
+    "topic": "mild_abdominal_pain",
+    "urgency": "soon",
+    "urgency_basis": "source",
+    "plain_text": "Pain in the belly should be checked. If the pain is severe, go to a health facility now. See a health worker soon. Do not wait for your next routine visit.",
+    "keywords": [
+      "stomach ache",
+      "tummy pain",
+      "maumivu ya tumbo"
+    ],
+    "sources": [
+      {
+        "doc": "WHO Pregnancy, Childbirth, Postpartum and Newborn Care guide, 3rd ed.",
+        "file": "Docs/who-pcpnc/who-pcpnc-3rd-edition.pdf",
+        "page": "C15",
+        "pdf_page": 57,
+        "quote": "abdominal pain"
+      }
+    ],
+    "accessed": "2026-12-13",
+    "checked": true
+  },
+  {
+    "id": "SS-06",
+    "topic": "feeling_ill",
+    "urgency": "soon",
+    "urgency_basis": "source",
+    "plain_text": "If you feel ill, have it checked. See a health worker soon. Do not wait for your next routine visit.",
+    "keywords": [
+      "feeling sick",
+      "unwell",
+      "najisikia mgonjwa"
+    ],
+    "sources": [
+      {
+        "doc": "WHO Pregnancy, Childbirth, Postpartum and Newborn Care guide, 3rd ed.",
+        "file": "Docs/who-pcpnc/who-pcpnc-3rd-edition.pdf",
+        "page": "C15",
+        "pdf_page": 57,
+        "quote": "feels ill"
+      }
+    ],
+    "accessed": "2026-12-13",
+    "checked": true
+  },
+  {
+    "id": "SS-07",
+    "topic": "leg_swelling",
+    "urgency": "soon",
+    "urgency_basis": "source",
+    "plain_text": "Swelling of the legs should be checked. If your face and hands swell, go to a health facility now. See a health worker soon. Do not wait for your next routine visit.",
+    "keywords": [
+      "swollen legs",
+      "swollen feet",
+      "miguu imevimba"
+    ],
+    "sources": [
+      {
+        "doc": "WHO Pregnancy, Childbirth, Postpartum and Newborn Care guide, 3rd ed.",
+        "file": "Docs/who-pcpnc/who-pcpnc-3rd-edition.pdf",
+        "page": "C15",
+        "pdf_page": 57,
+        "quote": "swelling of fingers, face"
+      },
+      {
+        "doc": "Kenya Clinical Guidelines for Level 1 Community Health Services (2025)",
+        "file": "Docs/kenya-community-guidelines/kenya-level1-community-2025.pdf",
+        "page": "21",
+        "pdf_page": 37,
+        "quote": "Swelling of legs, arms, or face"
+      }
+    ],
+    "accessed": "2026-12-13",
+    "checked": true
+  },
+  {
+    "id": "SS-08",
+    "topic": "long_cough",
+    "urgency": "soon",
+    "urgency_basis": "our_judgement",
+    "plain_text": "A cough that lasts a long time, such as more than a month, should be checked. See a health worker soon. Do not wait for your next routine visit.",
+    "keywords": [
+      "long cough",
+      "coughing for weeks",
+      "kikohozi"
+    ],
+    "sources": [
+      {
+        "doc": "WHO Pregnancy, Childbirth, Postpartum and Newborn Care guide, 3rd ed.",
+        "file": "Docs/who-pcpnc/who-pcpnc-3rd-edition.pdf",
+        "page": "C10",
+        "pdf_page": 52,
+        "quote": "cough more than 1 month"
+      }
+    ],
+    "accessed": "2026-12-13",
+    "checked": true
+  },
+  {
+    "id": "SS-09",
+    "topic": "weight_loss",
+    "urgency": "soon",
+    "urgency_basis": "our_judgement",
+    "plain_text": "Losing weight, or not gaining weight, during pregnancy should be checked. See a health worker soon. Do not wait for your next routine visit.",
+    "keywords": [
+      "losing weight",
+      "getting thin",
+      "kupungua uzito"
+    ],
+    "sources": [
+      {
+        "doc": "WHO Pregnancy, Childbirth, Postpartum and Newborn Care guide, 3rd ed.",
+        "file": "Docs/who-pcpnc/who-pcpnc-3rd-edition.pdf",
+        "page": "C10",
+        "pdf_page": 52,
+        "quote": "weight loss or no weight gain"
+      }
+    ],
+    "accessed": "2026-12-13",
+    "checked": true
+  },
+  {
+    "id": "SS-10",
+    "topic": "tiredness",
+    "urgency": "soon",
+    "urgency_basis": "our_judgement",
+    "plain_text": "Getting tired or out of breath very easily can be a sign of low blood. If you have difficulty breathing or look very pale, go to a health facility now. See a health worker soon. Do not wait for your next routine visit.",
+    "keywords": [
+      "very tired",
+      "weak",
+      "uchovu"
+    ],
+    "sources": [
+      {
+        "doc": "Kenya Clinical Guidelines for Level 1 Community Health Services (2025)",
+        "file": "Docs/kenya-community-guidelines/kenya-level1-community-2025.pdf",
+        "page": "21",
+        "pdf_page": 37,
+        "quote": "easily becoming tired or out of breath"
+      }
+    ],
+    "accessed": "2026-12-13",
+    "checked": true
+  },
+  {
+    "id": "CS-01",
+    "topic": "nausea",
+    "urgency": "routine",
+    "urgency_basis": "source",
+    "plain_text": "Nausea is common in early pregnancy. Ginger or chamomile may help. If vomiting is severe or does not stop, go to a health facility.",
+    "keywords": [
+      "nausea",
+      "feel like vomiting",
+      "kichefuchefu"
+    ],
+    "sources": [
+      {
+        "doc": "WHO recommendations on antenatal care (2016)",
+        "file": "Docs/9789241549912-eng.pdf",
+        "page": "xv",
+        "pdf_page": 17,
+        "quote": "Ginger, chamomile"
+      }
+    ],
+    "accessed": "2026-12-13",
+    "checked": true
+  },
+  {
+    "id": "CS-02",
+    "topic": "heartburn",
+    "urgency": "routine",
+    "urgency_basis": "source",
+    "plain_text": "For heartburn, changes to what and how you eat can help. If it still troubles you, ask a health worker.",
+    "keywords": [
+      "heartburn",
+      "chest burning after food",
+      "kiungulia"
+    ],
+    "sources": [
+      {
+        "doc": "WHO recommendations on antenatal care (2016)",
+        "file": "Docs/9789241549912-eng.pdf",
+        "page": "xv",
+        "pdf_page": 17,
+        "quote": "Advice on diet and lifestyle is recommended to prevent and relieve heartburn"
+      }
+    ],
+    "accessed": "2026-12-13",
+    "checked": true
+  },
+  {
+    "id": "CS-03",
+    "topic": "leg_cramps",
+    "urgency": "routine",
+    "urgency_basis": "source",
+    "plain_text": "Leg cramps can happen in pregnancy. A health worker can suggest ways to relieve them.",
+    "keywords": [
+      "leg cramps",
+      "muscle pulling",
+      "mkazo wa miguu"
+    ],
+    "sources": [
+      {
+        "doc": "WHO recommendations on antenatal care (2016)",
+        "file": "Docs/9789241549912-eng.pdf",
+        "page": "xv",
+        "pdf_page": 17,
+        "quote": "relief of leg cramps in pregnancy"
+      }
+    ],
+    "accessed": "2026-12-13",
+    "checked": true
+  },
+  {
+    "id": "CS-04",
+    "topic": "back_pain",
+    "urgency": "routine",
+    "urgency_basis": "source",
+    "plain_text": "Regular exercise during pregnancy helps prevent low back and pelvic pain. Ask a health worker if the pain troubles you.",
+    "keywords": [
+      "back pain",
+      "waist pain",
+      "maumivu ya mgongo"
+    ],
+    "sources": [
+      {
+        "doc": "WHO recommendations on antenatal care (2016)",
+        "file": "Docs/9789241549912-eng.pdf",
+        "page": "xv",
+        "pdf_page": 17,
+        "quote": "Regular exercise throughout pregnancy is recommended to prevent"
+      }
+    ],
+    "accessed": "2026-12-13",
+    "checked": true
+  },
+  {
+    "id": "CS-05",
+    "topic": "constipation",
+    "urgency": "routine",
+    "urgency_basis": "source",
+    "plain_text": "For constipation, start with changes to what you eat. Foods with fibre, such as wheat bran, can help.",
+    "keywords": [
+      "constipation",
+      "hard stool",
+      "kufunga choo"
+    ],
+    "sources": [
+      {
+        "doc": "WHO recommendations on antenatal care (2016)",
+        "file": "Docs/9789241549912-eng.pdf",
+        "page": "xv",
+        "pdf_page": 17,
+        "quote": "relieve constipation in pregnancy"
+      }
+    ],
+    "accessed": "2026-12-13",
+    "checked": true
+  },
+  {
+    "id": "CS-06",
+    "topic": "varicose_veins",
+    "urgency": "routine",
+    "urgency_basis": "source",
+    "plain_text": "For swollen veins or mild swelling of the legs, resting with your legs raised can help. If your face or hands swell, go to a health facility now.",
+    "keywords": [
+      "varicose veins",
+      "leg veins",
+      "mishipa ya miguu"
+    ],
+    "sources": [
+      {
+        "doc": "WHO recommendations on antenatal care (2016)",
+        "file": "Docs/9789241549912-eng.pdf",
+        "page": "xv",
+        "pdf_page": 17,
+        "quote": "leg elevation"
+      }
+    ],
+    "accessed": "2026-12-13",
+    "checked": true
+  },
+  {
+    "id": "CS-07",
+    "topic": "bleeding_gums",
+    "urgency": "routine",
+    "urgency_basis": "source",
+    "plain_text": "If your gums bleed when you brush your teeth, visit a dentist or oral health officer.",
+    "keywords": [
+      "bleeding gums",
+      "fizi kutoka damu"
+    ],
+    "sources": [
+      {
+        "doc": "Kenya MOH Mother and Child Health Handbook (2020)",
+        "file": "Docs/kenya-mch-handbook/kenya-mch-handbook-2020.pdf",
+        "page": "13",
+        "pdf_page": 15,
+        "quote": "if your gums bleed during tooth brushing"
+      }
+    ],
+    "accessed": "2026-12-13",
+    "checked": true
+  },
+  {
+    "id": "CS-08",
+    "topic": "vomiting_on_brushing",
+    "urgency": "routine",
+    "urgency_basis": "source",
+    "plain_text": "If brushing your teeth makes you feel like vomiting, try brushing about one hour after your last meal.",
+    "keywords": [
+      "brushing teeth vomit",
+      "mswaki"
+    ],
+    "sources": [
+      {
+        "doc": "Kenya MOH Mother and Child Health Handbook (2020)",
+        "file": "Docs/kenya-mch-handbook/kenya-mch-handbook-2020.pdf",
+        "page": "13",
+        "pdf_page": 15,
+        "quote": "try brushing about one hour after your last meal"
+      }
+    ],
+    "accessed": "2026-12-13",
+    "checked": true
+  },
+  {
+    "id": "VC-01",
+    "topic": "number_of_visits",
+    "urgency": "routine",
+    "urgency_basis": "source",
+    "plain_text": "Start antenatal clinic as early as you can, and attend 8 times during your pregnancy.",
+    "keywords": [
+      "how many visits",
+      "clinic visits",
+      "kliniki mara ngapi"
+    ],
+    "sources": [
+      {
+        "doc": "Kenya MOH Mother and Child Health Handbook (2020)",
+        "file": "Docs/kenya-mch-handbook/kenya-mch-handbook-2020.pdf",
+        "page": "13",
+        "pdf_page": 15,
+        "quote": "attend 8 times during the pregnancy"
+      },
+      {
+        "doc": "WHO recommendations on antenatal care (2016)",
+        "file": "Docs/9789241549912-eng.pdf",
+        "page": "xvi",
+        "pdf_page": 18,
+        "quote": "minimum of eight contacts"
+      }
+    ],
+    "accessed": "2026-12-13",
+    "checked": true
+  },
+  {
+    "id": "VC-02",
+    "topic": "visit_schedule",
+    "urgency": "routine",
+    "urgency_basis": "source",
+    "plain_text": "The 8 contacts are: up to 12 weeks, then at 20, 26, 30, 34, 36, 38 and 40 weeks.",
+    "keywords": [
+      "visit schedule",
+      "when is my next visit",
+      "ratiba ya kliniki"
+    ],
+    "sources": [
+      {
+        "doc": "Kenya MOH Mother and Child Health Handbook (2020)",
+        "file": "Docs/kenya-mch-handbook/kenya-mch-handbook-2020.pdf",
+        "page": "10",
+        "pdf_page": 12,
+        "quote": "Up to 12 weeks"
+      }
+    ],
+    "accessed": "2026-12-13",
+    "checked": true
+  },
+  {
+    "id": "VC-03",
+    "topic": "tetanus_vaccine",
+    "urgency": "routine",
+    "urgency_basis": "source",
+    "plain_text": "You may need a tetanus and diphtheria (TD) injection in pregnancy. Ask at the clinic which dose is due.",
+    "keywords": [
+      "tetanus",
+      "injection",
+      "sindano ya pepopunda"
+    ],
+    "sources": [
+      {
+        "doc": "Kenya MOH Mother and Child Health Handbook (2020)",
+        "file": "Docs/kenya-mch-handbook/kenya-mch-handbook-2020.pdf",
+        "page": "11",
+        "pdf_page": 13,
+        "quote": "Tetanus Diphtheria (TD) Vaccination"
+      }
+    ],
+    "accessed": "2026-12-13",
+    "checked": true
+  },
+  {
+    "id": "VC-04",
+    "topic": "malaria_prevention",
+    "urgency": "routine",
+    "urgency_basis": "source",
+    "plain_text": "In areas with malaria, preventive medicine is given at the antenatal clinic from 13 weeks. Ask your health worker.",
+    "keywords": [
+      "malaria",
+      "SP",
+      "dawa ya malaria"
+    ],
+    "sources": [
+      {
+        "doc": "Kenya MOH Mother and Child Health Handbook (2020)",
+        "file": "Docs/kenya-mch-handbook/kenya-mch-handbook-2020.pdf",
+        "page": "10",
+        "pdf_page": 12,
+        "quote": "in malaria endemic areas"
+      }
+    ],
+    "accessed": "2026-12-13",
+    "checked": true
+  },
+  {
+    "id": "VC-05",
+    "topic": "mosquito_net",
+    "urgency": "routine",
+    "urgency_basis": "source",
+    "plain_text": "Sleep under a long lasting insecticide treated mosquito net.",
+    "keywords": [
+      "mosquito net",
+      "neti"
+    ],
+    "sources": [
+      {
+        "doc": "Kenya MOH Mother and Child Health Handbook (2020)",
+        "file": "Docs/kenya-mch-handbook/kenya-mch-handbook-2020.pdf",
+        "page": "13",
+        "pdf_page": 15,
+        "quote": "Sleep under a Long Lasting Insecticidal Net"
+      }
+    ],
+    "accessed": "2026-12-13",
+    "checked": true
+  },
+  {
+    "id": "VC-06",
+    "topic": "ultrasound",
+    "urgency": "routine",
+    "urgency_basis": "source",
+    "plain_text": "One ultrasound scan before 24 weeks of pregnancy is recommended.",
+    "keywords": [
+      "scan",
+      "ultrasound",
+      "picha ya mtoto"
+    ],
+    "sources": [
+      {
+        "doc": "WHO recommendations on antenatal care (2016)",
+        "file": "Docs/9789241549912-eng.pdf",
+        "page": "xiv",
+        "pdf_page": 16,
+        "quote": "One ultrasound scan before 24 weeks"
+      }
+    ],
+    "accessed": "2026-12-13",
+    "checked": true
+  },
+  {
+    "id": "VC-07",
+    "topic": "clinic_tests",
+    "urgency": "routine",
+    "urgency_basis": "source",
+    "plain_text": "At the clinic you are offered tests for HIV, syphilis and hepatitis B.",
+    "keywords": [
+      "HIV test",
+      "blood tests",
+      "kipimo cha damu"
+    ],
+    "sources": [
+      {
+        "doc": "Kenya MOH Mother and Child Health Handbook (2020)",
+        "file": "Docs/kenya-mch-handbook/kenya-mch-handbook-2020.pdf",
+        "page": "7",
+        "pdf_page": 9,
+        "quote": "Triple testing"
+      }
+    ],
+    "accessed": "2026-12-13",
+    "checked": true
+  },
+  {
+    "id": "VC-08",
+    "topic": "birth_plan",
+    "urgency": "routine",
+    "urgency_basis": "source",
+    "plain_text": "Make a birth plan: where you will deliver, how you will get there, how you will pay, and who will go with you.",
+    "keywords": [
+      "birth plan",
+      "delivery plan",
+      "mpango wa kujifungua"
+    ],
+    "sources": [
+      {
+        "doc": "WHO Pregnancy, Childbirth, Postpartum and Newborn Care guide, 3rd ed.",
+        "file": "Docs/who-pcpnc/who-pcpnc-3rd-edition.pdf",
+        "page": "C14",
+        "pdf_page": 56,
+        "quote": "How will she get there"
+      }
+    ],
+    "accessed": "2026-12-13",
+    "checked": true
+  },
+  {
+    "id": "VC-09",
+    "topic": "what_to_bring",
+    "urgency": "routine",
+    "urgency_basis": "source",
+    "plain_text": "For delivery, carry your clinic record, clean cloths, pads, clothes for you and the baby, and food and water.",
+    "keywords": [
+      "what to carry",
+      "hospital bag",
+      "vitu vya kubeba"
+    ],
+    "sources": [
+      {
+        "doc": "WHO Pregnancy, Childbirth, Postpartum and Newborn Care guide, 3rd ed.",
+        "file": "Docs/who-pcpnc/who-pcpnc-3rd-edition.pdf",
+        "page": "C14",
+        "pdf_page": 56,
+        "quote": "Clean cloths for washing, drying and wrapping the baby"
+      }
+    ],
+    "accessed": "2026-12-13",
+    "checked": true
+  },
+  {
+    "id": "VC-10",
+    "topic": "living_far",
+    "urgency": "routine",
+    "urgency_basis": "source",
+    "plain_text": "If you live far from the facility, go 2 to 3 weeks before your due date and stay nearby.",
+    "keywords": [
+      "live far",
+      "far from hospital",
+      "naishi mbali"
+    ],
+    "sources": [
+      {
+        "doc": "WHO Pregnancy, Childbirth, Postpartum and Newborn Care guide, 3rd ed.",
+        "file": "Docs/who-pcpnc/who-pcpnc-3rd-edition.pdf",
+        "page": "C14",
+        "pdf_page": 56,
+        "quote": "she should go 2"
+      }
+    ],
+    "accessed": "2026-12-13",
+    "checked": true
+  },
+  {
+    "id": "VC-11",
+    "topic": "carry_handbook",
+    "urgency": "routine",
+    "urgency_basis": "source",
+    "plain_text": "Carry your Mother and Child Health Handbook to every visit, including emergencies.",
+    "keywords": [
+      "clinic book",
+      "handbook",
+      "kitabu cha kliniki"
+    ],
+    "sources": [
+      {
+        "doc": "WHO Pregnancy, Childbirth, Postpartum and Newborn Care guide, 3rd ed.",
+        "file": "Docs/who-pcpnc/who-pcpnc-3rd-edition.pdf",
+        "page": "C15",
+        "pdf_page": 57,
+        "quote": "bring her home-based maternal record to the health centre"
+      }
+    ],
+    "accessed": "2026-12-13",
+    "checked": true
+  },
+  {
+    "id": "NU-01",
+    "topic": "extra_meal",
+    "urgency": "routine",
+    "urgency_basis": "source",
+    "plain_text": "Eat one extra meal every day during pregnancy.",
+    "keywords": [
+      "how much to eat",
+      "extra meal",
+      "chakula"
+    ],
+    "sources": [
+      {
+        "doc": "Kenya MOH Mother and Child Health Handbook (2020)",
+        "file": "Docs/kenya-mch-handbook/kenya-mch-handbook-2020.pdf",
+        "page": "13",
+        "pdf_page": 15,
+        "quote": "Eat one extra meal every day during pregnancy"
+      }
+    ],
+    "accessed": "2026-12-13",
+    "checked": true
+  },
+  {
+    "id": "NU-02",
+    "topic": "food_groups",
+    "urgency": "routine",
+    "urgency_basis": "source",
+    "plain_text": "Eat from at least 5 of the 10 food groups every day. Foods such as beans, vegetables, milk, fish, meat, nuts and cereals help you stay strong.",
+    "keywords": [
+      "what to eat",
+      "diet",
+      "lishe"
+    ],
+    "sources": [
+      {
+        "doc": "Kenya MOH Mother and Child Health Handbook (2020)",
+        "file": "Docs/kenya-mch-handbook/kenya-mch-handbook-2020.pdf",
+        "page": "13",
+        "pdf_page": 15,
+        "quote": "Eat at least 5 of the 10 food groups everyday"
+      },
+      {
+        "doc": "WHO Pregnancy, Childbirth, Postpartum and Newborn Care guide, 3rd ed.",
+        "file": "Docs/who-pcpnc/who-pcpnc-3rd-edition.pdf",
+        "page": "C13",
+        "pdf_page": 55,
+        "quote": "eat a greater amount and variety of healthy foods"
+      }
+    ],
+    "accessed": "2026-12-13",
+    "checked": true
+  },
+  {
+    "id": "NU-03",
+    "topic": "water",
+    "urgency": "routine",
+    "urgency_basis": "source",
+    "plain_text": "Drink plenty of water, at least 8 glasses (2 litres) a day.",
+    "keywords": [
+      "water",
+      "how much to drink",
+      "maji"
+    ],
+    "sources": [
+      {
+        "doc": "Kenya MOH Mother and Child Health Handbook (2020)",
+        "file": "Docs/kenya-mch-handbook/kenya-mch-handbook-2020.pdf",
+        "page": "13",
+        "pdf_page": 15,
+        "quote": "Drink plenty of water at least 8 glasses per day"
+      }
+    ],
+    "accessed": "2026-12-13",
+    "checked": true
+  },
+  {
+    "id": "NU-04",
+    "topic": "iron_folic_acid",
+    "urgency": "routine",
+    "urgency_basis": "source",
+    "plain_text": "Take your iron and folic acid tablets every day with meals, as given at the clinic.",
+    "keywords": [
+      "iron tablets",
+      "folic acid",
+      "dawa za kuongeza damu"
+    ],
+    "sources": [
+      {
+        "doc": "Kenya MOH Mother and Child Health Handbook (2020)",
+        "file": "Docs/kenya-mch-handbook/kenya-mch-handbook-2020.pdf",
+        "page": "13",
+        "pdf_page": 15,
+        "quote": "Take iron and folic acid supplements"
+      },
+      {
+        "doc": "Kenya MOH Mother and Child Health Handbook (2020)",
+        "file": "Docs/kenya-mch-handbook/kenya-mch-handbook-2020.pdf",
+        "page": "10",
+        "pdf_page": 12,
+        "quote": "Taken with meals"
+      }
+    ],
+    "accessed": "2026-12-13",
+    "checked": true
+  },
+  {
+    "id": "NU-05",
+    "topic": "caffeine",
+    "urgency": "routine",
+    "urgency_basis": "source",
+    "plain_text": "If you drink a lot of coffee, tea or other drinks with caffeine, cut down during pregnancy.",
+    "keywords": [
+      "coffee",
+      "tea",
+      "kahawa",
+      "chai"
+    ],
+    "sources": [
+      {
+        "doc": "WHO recommendations on antenatal care (2016)",
+        "file": "Docs/9789241549912-eng.pdf",
+        "page": "xii",
+        "pdf_page": 14,
+        "quote": "lowering daily caffeine intake"
+      }
+    ],
+    "accessed": "2026-12-13",
+    "checked": true
+  },
+  {
+    "id": "NU-06",
+    "topic": "alcohol_tobacco",
+    "urgency": "routine",
+    "urgency_basis": "source",
+    "plain_text": "Do not drink alcohol or smoke during pregnancy, and stay away from other people's smoke.",
+    "keywords": [
+      "alcohol",
+      "smoking",
+      "pombe",
+      "sigara"
+    ],
+    "sources": [
+      {
+        "doc": "WHO Pregnancy, Childbirth, Postpartum and Newborn Care guide, 3rd ed.",
+        "file": "Docs/who-pcpnc/who-pcpnc-3rd-edition.pdf",
+        "page": "C13",
+        "pdf_page": 55,
+        "quote": "Avoid alcohol and smoking during pregnancy"
+      }
+    ],
+    "accessed": "2026-12-13",
+    "checked": true
+  },
+  {
+    "id": "NU-07",
+    "topic": "medicines",
+    "urgency": "routine",
+    "urgency_basis": "source",
+    "plain_text": "Do not take any medicine unless it is prescribed at a health centre or hospital.",
+    "keywords": [
+      "medicine",
+      "painkiller",
+      "dawa"
+    ],
+    "sources": [
+      {
+        "doc": "WHO Pregnancy, Childbirth, Postpartum and Newborn Care guide, 3rd ed.",
+        "file": "Docs/who-pcpnc/who-pcpnc-3rd-edition.pdf",
+        "page": "C13",
+        "pdf_page": 55,
+        "quote": "NOT to take medication unless prescribed"
+      }
+    ],
+    "accessed": "2026-12-13",
+    "checked": true
+  }
+]

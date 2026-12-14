@@ -1,0 +1,7 @@
+{
+  "go_now": "Please go to the nearest health facility now. Do not wait for your next visit. Ask someone to take you, and carry your Mother and Child Health Handbook. This is information, not a diagnosis.",
+  "go_now_sw": "Tafadhali nenda kwenye kituo cha afya kilicho karibu sasa hivi. Usisubiri ziara yako ijayo. Omba mtu akupeleke, na ubebe kitabu chako cha Afya ya Mama na Mtoto. Hii ni habari tu, si utambuzi wa ugonjwa.",
+  "no_diagnosis": "I can't tell you what condition you have or which medicine to take. Please see a health worker. This is information, not a diagnosis.",
+  "dont_know": "I don't have checked information on that. Please ask a health worker. This is information, not a diagnosis.",
+  "system_error": "Sorry, I can't answer right now. If you have bleeding, a bad headache, fits, or your baby is moving less, go to a health facility now. Otherwise, please ask a health worker."
+}

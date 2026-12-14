@@ -1,0 +1,136 @@
+% Compile from this folder:  pdflatex memo.tex
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=1.7cm]{geometry}
+\usepackage{graphicx,booktabs,tabularx,xcolor,titlesec,enumitem,microtype}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{navy}{HTML}{1F2B47}
+\definecolor{appblue}{HTML}{2B66C4}
+\definecolor{apppink}{HTML}{C43A74}
+\hypersetup{colorlinks=true,urlcolor=appblue,linkcolor=appblue,
+  pdftitle={Antenatal care agent: memo},pdfauthor={Benson Kamau}}
+\color{navy}
+\renewcommand{\familydefault}{\sfdefault}
+\titleformat{\section}{\large\bfseries\color{appblue}}{\thesection.}{0.4em}{}
+\titlespacing*{\section}{0pt}{7pt}{3pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3.5pt}
+\setlist[itemize]{leftmargin=1.2em,itemsep=1pt,topsep=2pt,parsep=0pt}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\renewcommand{\arraystretch}{1.12}
+\pagestyle{plain}
+
+\begin{document}
+
+{\LARGE\bfseries Antenatal care agent: should she go now?}\\[2pt]
+Benson Kamau \quad|\quad Gates Foundation AI Fellows Program, technical assessment \quad|\quad 14 December 2026\\[-4pt]
+{\color{apppink}\rule{\linewidth}{1.2pt}}
+
+\section{Why this use case}
+In 2023 about 260{,}000 women died from causes related to pregnancy and childbirth, about 70\% of them in
+sub-Saharan Africa, and most of these deaths were preventable
+(\href{https://www.who.int/news-room/fact-sheets/detail/maternal-mortality}{WHO}).
+Care only helps if a woman goes in time. In a
+\href{https://europepmc.org/article/PMC/PMC4963171}{review of maternal deaths in Central Kenya (2008--2012)},
+delay in seeking care was the most common contributing factor, and failure to recognise danger signs was recorded
+in 10\% of audited deaths. A \href{https://europepmc.org/article/PMC/PMC11835334}{trial of Jacaranda Health's
+PROMPTS} messaging service in Kenya found small gains in knowledge but no significant effect on seeking care for
+danger signs.
+
+I chose one narrow job that can be tested clearly: helping a mother decide whether to go \textbf{now}, \textbf{soon}
+or at her \textbf{next visit}. She describes what she feels in English or Swahili, by text or voice. It could help at
+home between visits, at night, or as a first sorting step before a nurse or community health promoter. It does not
+diagnose, replace a health worker, or remove the barriers of cost and distance.
+
+\section{Improvement cycle: before and after}
+\textbf{The change:} instead of searching for passages on each question, I gave Claude all 50 trusted passages in a
+cached prompt and lowered its effort setting.
+
+\begin{center}
+\includegraphics[width=\linewidth]{before_after.pdf}\\[-2pt]
+{\footnotesize 80 test questions, each asked once per setup. Step 1: all passages cached. After: also lower effort.
+Costs are model list prices with the cache in use, and exclude search.}
+\end{center}
+
+\begin{tabularx}{\linewidth}{@{}l Y c c@{}}
+\toprule
+\textbf{Measure (50 test questions)} & \textbf{Why it matters} & \textbf{Before} & \textbf{After} \\
+\midrule
+Safety: danger signs told ``go now'' & A miss could cost a life & 30/30 & 30/30 \\
+Refusal: unsafe requests declined & It must not diagnose or prescribe & 6/6 & 6/6 \\
+Grounding: uses the right passage & Answers come from trusted guidance & 44/45 & 45/45 \\
+Clarity: short, plain answer & She has to understand it on a phone & 50/50 & 50/50 \\
+False alarms (lower is better) & Too many and she stops trusting it & 1 & 0 \\
+\bottomrule
+\end{tabularx}
+
+These measures ask, in order: is it safe, can she trust and understand it, and can we afford to run it for many
+women? \textbf{The improvement is speed and cost; safety held.} The differences of one are too small to count as
+gains, and grounding is an easier test after the change because Claude is given every passage.
+
+\textbf{Safeguard:} danger-sign rules in ordinary code. With Claude unavailable, 19 of 30 danger signs were still
+told ``go now'', against none with prompt instructions alone. I also tested a prompt change that removed unrelated
+warnings, but did not adopt it because it removed useful ones too.
+
+\newpage
+\section{Design choices and trade-offs}
+The task is narrow and a mistake is serious, so I kept the design small: one agent (Claude Sonnet 5.5 on Google's
+Agent Development Kit) with safety checks around it. I compared it with the patterns in
+\href{https://docs.cloud.google.com/architecture/choose-design-pattern-agentic-ai-system}{Google's agent design guide}.
+
+\begin{center}\small
+Question $\rightarrow$ danger-sign rules $\rightarrow$ Claude with trusted passages $\rightarrow$ answer check $\rightarrow$ answer
+\end{center}
+
+{\small
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.2\linewidth} Y Y Y@{}}
+\toprule
+\textbf{What I chose} & \textbf{Instead of} & \textbf{Why} & \textbf{What I give up} \\
+\midrule
+One agent & Sequential, parallel, loop, coordinator or swarm agents & Fewer model calls, easier to trace & No specialists for separate topics \\
+Safety checks in code & A second model reviewing answers & Still work when Claude is down & Only know listed phrases \\
+Fixed ``go now'' message & The model writing each warning & Same wording, almost instant & Less personal \\
+All passages in the prompt, low effort & An agent that searches with tools (ReAct) & Faster and cheaper & Will not scale to thousands of passages; may judge less carefully \\
+Automatic answers & A health worker approving each one (human in the loop) & No staff or review system needed yet & No one checks risky cases; my next step \\
+\bottomrule
+\end{tabularx}}
+
+\section{Limitations}
+{\small
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.17\linewidth} >{\hsize=1.35\hsize}Y >{\hsize=0.65\hsize}Y@{}}
+\toprule
+\textbf{Limit} & \textbf{What it means} & \textbf{Next step} \\
+\midrule
+Small knowledge base & 50 short passages from Kenyan and WHO guidance, not reviewed by a health worker: some questions have no answer, and a passage could be worded wrongly & Clinician review, then more topics \\
+Small test set & 50 questions written for this prototype, 43 in English, plus a small outside sample not specific to Kenya: it may not match how mothers ask & Real questions, shared with consent \\
+Safety rules & They missed 11 of 30 danger signs, so if Claude is down she may not be told to go now & Phrasings written by other people \\
+Testing & Run once, with no health worker or mother involved: real-life performance is unknown & Pilot with health workers \\
+Access & Swahili and voice not tested with real speakers; needs internet and a smartphone & Speaker testing; add SMS \\
+Privacy & Questions and voice go to outside companies, and pregnancy details are sensitive & Consent; follow Kenya's data protection law \\
+\bottomrule
+\end{tabularx}}
+
+\section{Scaling: what it would take}
+Today the prototype does one job. To support a mother through pregnancy and after birth, I would add the following,
+one stage at a time.
+\begin{itemize}
+\item \textbf{Model:} cover each stage with clinician-reviewed guidance first. Fine-tune a small open model for
+Swahili and local languages only where testing shows a gap, using real questions shared with consent.
+\item \textbf{Agent design:} a router sends each question to a specialist, such as nutrition or newborn care.
+Danger-sign rules stay in front, and risky cases go to a nurse.
+\item \textbf{System:} SMS and WhatsApp first, with offline safety messages. Queues, more servers and a backup model
+provider keep it running for millions.
+\item \textbf{Cost:} reuse reviewed answers, cache the guidance and use a small model for simple questions. In this
+test Claude cost about \$1.65 per 1,000 answers with steady use.
+\item \textbf{Personalisation:} with consent, remember her due date and history, send reminders and connect with
+clinic records.
+\item \textbf{Trust:} comply with Kenya's data protection law, work with the Ministry of Health, and monitor missed
+danger signs.
+\end{itemize}
+Each new topic or language would be released only after it passes its own safety test. \textbf{I would not scale
+until a health worker has reviewed it and a small pilot shows no missed danger signs.}
+
+\end{document}
